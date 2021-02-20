@@ -8,3 +8,7 @@ This project is built in Ubuntu 20.04 and packaged using `poetry` (python-poetry
   (Running `pip install -e` to install the package in editable mode does not work because there is no _setup.py_ file.)
 - If you want only the dependencies installed, then run `poetry install --no-root` instead.
 - Unit tests can be run by running `python -m pytest` from within the root directory of the git repo.
+
+Dev directory structure:
+
+<img src="https://github.com/asitha-sena/python-ags4/blob/master/docs/media/dev_directory_structure.png" width=250>
